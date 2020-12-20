@@ -1,6 +1,6 @@
 # 関連リンク
 
-- [API Document](https://github.com/s14t284/CLue/wiki/API-Documentation-(in-Japanese))
+- [API Document](https://github.com/s14t284/CLue/wiki/API-Endpoint)
 - [UI Component List](https://s14t284.github.io/CLue)
 
 # 動作方法
