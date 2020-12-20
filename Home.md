@@ -29,3 +29,13 @@ $ curl http://localhost:8080/api/v1/papers/1
 "url":https://www.anlp.jp/proceedings/annual_meeting/~~", "introduction":"~~", .... 
 }
 ```
+
+## UIの起動方法
+
+1. 以下のコマンドを実行（そのうち、docker-composeでAPIと同時に起動するようにしたい）
+
+```bash
+$ cd frontend
+$ npm ci
+$ npm start  # APIを起動してから
+```
