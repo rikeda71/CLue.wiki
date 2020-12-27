@@ -7,7 +7,7 @@
 
 ## APIの起動方法
 
-1. [gist](https://gist.github.com/s14t284/165fb4865a023fcf92519f6493d3fb6c)からデータをダウンロードして解答しておく
+1. [gist](https://gist.github.com/s14t284/165fb4865a023fcf92519f6493d3fb6c)からデータをダウンロードして解凍しておく
 
 2. 以下のコマンドを実行
 
