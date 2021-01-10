@@ -5,7 +5,7 @@
 
 # 動作方法
 
-## APIの起動方法
+## 起動方法
 
 1. [gist](https://gist.github.com/s14t284/165fb4865a023fcf92519f6493d3fb6c)からデータをダウンロードして解凍しておく
 
@@ -30,12 +30,4 @@ $ curl http://localhost:8080/api/v1/papers/1
 }
 ```
 
-## UIの起動方法
-
-1. 以下のコマンドを実行（そのうち、docker-composeでAPIと同時に起動するようにしたい）
-
-```bash
-$ cd frontend
-$ npm ci
-$ npm start  # APIを起動してから
-```
+5. ブラウザから `localhost:3000` にアクセスしてページを開く
