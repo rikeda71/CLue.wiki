@@ -25,6 +25,9 @@
 1. 以下のコマンドを実行
 
     ```bash
+    $ cd frontend
+    $ npm ci
+    $ cd ../
     $ docker-compose up -d
     ```
 
