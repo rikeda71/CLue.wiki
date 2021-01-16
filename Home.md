@@ -18,6 +18,9 @@ $ docker-compose up -d
 3. 以下のコマンドを実行
 
 ```bash
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$ pip install -r requirements.txt
 $ python3 utils/insert_tsv_to_db.py -d ダウンロードしたデータのディレクトリ -s nlp -l japanese  # データをMySQLに投入する
 ```
 
